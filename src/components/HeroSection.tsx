@@ -2,6 +2,25 @@
 import { Contacts, TopText } from '@/types/portfolioTypes';
 import { Github, Linkedin, Mail, ExternalLink } from 'lucide-react';
 
+// Renders [label](url) segments in config text as links.
+const withLinks = (text: string) =>
+  text.split(/(\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    return m ? (
+      <a
+        key={i}
+        href={m[2]}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="underline underline-offset-4 hover:text-foreground"
+      >
+        {m[1]}
+      </a>
+    ) : (
+      part
+    );
+  });
+
 const HeroSection = ({
   topText,
   contacts,
@@ -11,7 +30,7 @@ const HeroSection = ({
 }) => {
   return (
     <section id="hero" className="min-h-screen flex items-center pt-20 pb-10">
-      <div className="section-container">
+      <div className="section-container flex flex-col-reverse md:flex-row md:items-center md:justify-between gap-10">
         <div
           className="flex flex-col space-y-6 max-w-3xl animate-fade-in"
           style={{ animationDelay: "0.2s" }}
@@ -34,8 +53,8 @@ const HeroSection = ({
           </h2>
 
           <div className="prose text-muted-foreground max-w-full">
-            <p className="text-base md:text-lg">{topText.personalIntroOne}</p>
-            <p className="text-base md:text-lg">{topText.personalIntroTwo}</p>
+            <p className="text-base md:text-lg">{withLinks(topText.personalIntroOne)}</p>
+            <p className="text-base md:text-lg">{withLinks(topText.personalIntroTwo)}</p>
             <p className="mt-4 text-base font-medium">{topText.openTo}</p>
           </div>
 
@@ -80,6 +99,15 @@ const HeroSection = ({
             </a>
           </div>
         </div>
+
+        <img
+          src="/images/octave.jpg"
+          alt="Yohannes Tezera"
+          width={288}
+          height={288}
+          className="w-32 h-32 md:w-64 md:h-64 lg:w-72 lg:h-72 shrink-0 rounded-full object-cover ring-4 ring-secondary shadow-lg animate-fade-in"
+          style={{ animationDelay: "0.4s" }}
+        />
       </div>
     </section>
   );
