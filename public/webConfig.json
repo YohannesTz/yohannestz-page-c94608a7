@@ -9,12 +9,13 @@
   "topText": {
     "stacks": [
       "Android",
-      "Web",
+      "Kotlin Multiplatform",
+      "Payments & IoT",
       "Backend"
     ],
-    "personalIntroOne": "Hi, Yohannes here, a programmer who constantly seeks innovative solutions to everyday problems. I've honed my analytical thinking and collaboration skills in those years, and I love working with a team. I love collaborating and making connections.",
-    "personalIntroTwo": "I am always open to chatting about tech startups, and I would love for you to connect with me. Please feel free to message me if you want work done. Skills: Java, Android, React, Flutter, and Kotlin.",
-    "personalSkills": "Java, Android, Flutter, and kotlin.",
+    "personalIntroOne": "Hi, Yohannes here, a Senior Mobile Engineer building production Android and Kotlin Multiplatform apps across payments, fintech hardware, and smart-home IoT. I enjoy the hard parts: NFC and contactless payments, native SDKs and JNI, and debugging crashes down to the disassembly.",
+    "personalIntroTwo": "I also build developer tooling: I created BuildAtlas, a self-hosted replacement for Expo EAS builds and OTA updates. I'm always open to chatting about mobile, fintech, and tech startups, so feel free to reach out. Skills: Kotlin, Jetpack Compose, Compose Multiplatform, Java, NFC/HCE, BLE, and TypeScript/Node.js.",
+    "personalSkills": "Kotlin, Jetpack Compose, Compose Multiplatform, Java, NFC/HCE, and TypeScript.",
     "openTo": "Open to: remote jobs",
     "resumeLink": "https://drive.google.com/file/d/1LFXI4oELZ05CxHVTSNYYv_8MlFsH3tCf/view?usp=sharing"
   },
@@ -54,7 +55,7 @@
   ],
   "experience": [
     {
-      "title": "Mobile Engineer",
+      "title": "Senior Mobile Engineer",
       "company": "Technolab Interactive PLC",
       "time": "Dec 2025 - Present"
     },
