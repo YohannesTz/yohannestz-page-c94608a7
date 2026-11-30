@@ -36,7 +36,7 @@ const HeroSection = ({
           alt="Yohannes Tezera"
           width={288}
           height={288}
-          className="w-40 h-40 md:w-64 md:h-64 lg:w-72 lg:h-72 shrink-0 object-cover animate-fade-in"
+          className="w-40 h-40 md:w-64 md:h-64 lg:w-72 lg:h-72 shrink-0 object-cover rounded-xl animate-fade-in"
           style={{ animationDelay: "0.2s" }}
         />
         <div
