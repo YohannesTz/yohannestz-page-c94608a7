@@ -13,8 +13,8 @@
       "Payments & IoT",
       "Backend"
     ],
-    "personalIntroOne": "Hi, Yohannes here, a Senior Mobile Engineer building production Android and Kotlin Multiplatform apps across payments, fintech hardware, and smart-home IoT. I enjoy the hard parts: NFC and contactless payments, native SDKs and JNI, and debugging crashes down to the disassembly.",
-    "personalIntroTwo": "I also build developer tooling: I created BuildAtlas, a self-hosted replacement for Expo EAS builds and OTA updates. I'm always open to chatting about mobile, fintech, and tech startups, so feel free to reach out. Skills: Kotlin, Jetpack Compose, Compose Multiplatform, Java, NFC/HCE, BLE, and TypeScript/Node.js.",
+    "personalIntroOne": "Hi, Yohannes here. I'm a mobile engineer, mostly Android and Kotlin Multiplatform. These days I work on payment terminals, NFC, and smart home apps, and I really like the hard bugs.",
+    "personalIntroTwo": "I also built BuildAtlas, our own replacement for Expo EAS. I'm always happy to talk about mobile and tech startups, so feel free to message me. Skills: Kotlin, Jetpack Compose, KMP, Java, and Node.js.",
     "personalSkills": "Kotlin, Jetpack Compose, Compose Multiplatform, Java, NFC/HCE, and TypeScript.",
     "openTo": "Open to: remote jobs",
     "resumeLink": "https://drive.google.com/file/d/11vEpOx34c6_q5Mv257kb9ZAL7qKbq827/view?usp=sharing"
