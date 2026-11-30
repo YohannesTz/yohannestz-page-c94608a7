@@ -30,7 +30,15 @@ const HeroSection = ({
 }) => {
   return (
     <section id="hero" className="min-h-screen flex items-center pt-20 pb-10">
-      <div className="section-container flex flex-col-reverse md:flex-row md:items-center md:justify-between gap-10">
+      <div className="section-container flex flex-col md:flex-row md:items-center gap-10">
+        <img
+          src="/images/octave.jpg"
+          alt="Yohannes Tezera"
+          width={288}
+          height={288}
+          className="w-40 h-40 md:w-64 md:h-64 lg:w-72 lg:h-72 shrink-0 object-cover animate-fade-in"
+          style={{ animationDelay: "0.2s" }}
+        />
         <div
           className="flex flex-col space-y-6 max-w-3xl animate-fade-in"
           style={{ animationDelay: "0.2s" }}
@@ -99,15 +107,6 @@ const HeroSection = ({
             </a>
           </div>
         </div>
-
-        <img
-          src="/images/octave.jpg"
-          alt="Yohannes Tezera"
-          width={288}
-          height={288}
-          className="w-32 h-32 md:w-64 md:h-64 lg:w-72 lg:h-72 shrink-0 rounded-full object-cover ring-4 ring-secondary shadow-lg animate-fade-in"
-          style={{ animationDelay: "0.4s" }}
-        />
       </div>
     </section>
   );
